@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:43:29Z",
+  "updatedAt": "2026-11-29T17:47:05Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
@@ -13,6 +13,14 @@
       "publishedAt": "2026-11-28T10:30:06Z",
       "thumbnail": "https://i.ytimg.com/vi/sP1FEEgZ6H4/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=sP1FEEgZ6H4"
+    },
+    {
+      "videoId": "UCrnY_kYVJY",
+      "title": "GitHub Repo, Branch, Commit & Pull Request (Practical Demo) | GitHub Series",
+      "description": "Welcome to Episode 1 of the SYT GitHub Learning & Interview Series! In this practical, hands-on walkthrough, we launch our official SYT GitHub repository (banksyt) and demonstrate the real-world Git & GitHub workflow used by Cloud and DevOps engineers every day.\n\nInstead of just theory, you'll see step-by-step how to manage branches using GitHub Desktop and VS Code, generate clean commit messages, push code to a remote repository, create a Pull Request (PR), merge into main/master, and clean up old branches—while uploading Day 1 of our Docker Interview Preparation Series!\n\n⏱️ TIMESTAMPS / CHAPTERS:\n00:00 Welcome to SYT & Cloud/DevOps Interview Series Intro\n01:00 SYT GitHub Repo Overview (banksyt) & Preparation Portal\n02:23 Why GitHub? Version Control System (VCS) & Team Collaboration Explained\n03:20 Creating a New Branch in GitHub Desktop (vs. git checkout -b)\n05:00 Publishing Local Branch to Remote GitHub Repository\n06:00 Practical Demo: Adding Docker Interview Day 1 README.md in VS Code\n07:25 AI Commit Messages (GitHub Copilot), Staging & Committing Changes\n08:15 Git 5-Stage Workflow Recap (Checkout, Switch, Add, Commit, Push)\n09:58 Creating & Merging a Pull Request (PR) into Main/Master\n10:53 Best Practice: Deleting Merged Branches to Save Storage & Cost\n11:10 Reviewing Merged Docker Day 1 Interview Questions & What's Next\n\n🔗 SERIES PLAYLISTS & RESOURCES:\n📂 SYT GitHub Repository (Docker & DevOps Interview Notes): [Insert banksyt Repo Link]\n🌐 SYT Exam & Interview Preparation Portal: [Insert Website Link]\n▶️ GitHub Learning & Interview Series Playlist: [Insert Playlist Link]\n🐳 Cloud & DevOps Interview Series (Docker Day 1): [Insert Playlist Link]\n\n📌 WHAT YOU WILL LEARN IN THIS VIDEO:\n• How a Version Control System (VCS) prevents code conflicts in a 10+ member team\n• Creating & publishing branches in GitHub Desktop vs. CLI (`git checkout -b`, `git switch`)\n• Writing commit messages with AI assistance & pushing files (`git add`, `git commit`, `git push`)\n• Raising a Pull Request (PR), merging into main, and deleting stale branches\n\n⚖️ COPYRIGHT & DISCLAIMER:\nAll code demonstrations, repository structures, and interview preparation materials shown in this video are original educational resources created by SYT for free community learning. Git, GitHub, GitHub Desktop, VS Code, and Docker are trademarks of their respective owners. Unauthorized re-uploading or commercial redistribution of this video is strictly prohibited.\n\n#GitHub #GitHubTutorial #DevOps #GitWorkflow #PullRequest #CodingInterview #CloudEngineering #sytem  #Github #OpenSource #CodingLife #TechCommunity #SoftwareDevelopment #VersionControl #Developers #ProgrammingTips #LearnToCode #CodeNewbie #GitHubTips #WebDevelopment #TechEducation #DevOps #CodingJourney #SourceCode #GitHubRepositories #TechTools #CollaborativeCoding #programmingcommunity",
+      "publishedAt": "2026-11-28T07:24:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/UCrnY_kYVJY/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UCrnY_kYVJY"
     },
     {
       "videoId": "xcWH95onZxA",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-08-24T17:55:43Z",
       "thumbnail": "https://i.ytimg.com/vi/kK_MXu0_vKo/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=kK_MXu0_vKo"
-    },
-    {
-      "videoId": "BSt3Yca9hOs",
-      "title": "Complete Bihar STET 2026 Computer Science Mock Test (100 Questions)",
-      "description": "Bihar STET 2026 Computer Science aspirants — this mock test is for you! 🔥\n\nIn this video, we solve and discuss Bihar STET 2026 Computer Science Mock Test questions, with a focus on the type of questions you can expect in STET Paper 2 Computer Science.\n\nIf you are preparing for Bihar STET Computer Science 2026, use this video to test your preparation, identify weak topics and improve your score.\n\n🎯 Bihar STET 2026 Paper 2 – Computer Science\n\nThe Bihar STET 2026 exam pattern includes 150 MCQs for 150 marks, with 100 marks from the specified subject and 50 marks from Art of Teaching & Other Skills. There is no negative marking. \n\n💻 Topics covered / useful for preparation\n\n• Computer Science\n• Data Structures\n• DBMS\n• Operating System\n• Computer Networks\n• Digital Logic\n• Programming\n• Computer Organization\n• Software Engineering\n• Web Technology\n• Cyber Security\n• Algorithms\n• Theory of Computation\n• General Computer Science concepts\n• Bihar STET Teaching Ability & Other Skills\n\n🎯 Who should watch?\n\n✅ Bihar STET 2026 Computer Science aspirants\n✅ Bihar STET Paper 2 candidates\n✅ B.Tech CSE / IT candidates preparing for STET\n✅ Computer Science teacher aspirants\n✅ Candidates looking for Bihar STET CS Mock Tests\n✅ Candidates preparing for Bihar STET Computer Science MCQs\n\nTry to solve the questions yourself before checking the answer. Keep a notebook and maintain an error log — your wrong answers are the topics you need to revise most.\n\n⸻\n\n⚠️ Testbook Copyright / Attribution Notice\n\nMock-test questions/material shown or discussed in this video are sourced from Testbook and remain the intellectual property of their respective copyright owners. Testbook® is a registered trademark of Testbook Edu Solutions Pvt. Ltd. This video is independently created for educational, discussion and exam-preparation purposes and is not affiliated with, sponsored by, or endorsed by Testbook.\n\nFor Bihar STET preparation, Testbook provides mock tests, previous-year papers and other preparation resources. \n\n\nKeywords: Bihar STET 2026, Bihar STET Computer Science 2026, Bihar STET CS 2026, Bihar STET Paper 2 Computer Science, Bihar STET Paper 2 2026, Bihar STET Computer Science Mock Test, Bihar STET CS Mock Test, Bihar STET Mock Test 2026, Bihar STET Computer Science MCQ, Bihar STET CS Questions, Bihar STET Computer Science Questions, Bihar STET 2026 Preparation, Bihar STET Computer Science Preparation, Bihar STET Paper 2 Preparation, Bihar STET Computer Science PYQ, Bihar STET Computer Science Practice Set, Bihar STET CS Practice Set, Testbook Bihar STET Mock Test, Testbook Bihar STET Computer Science, Bihar STET 2026 Mock Test, STET Computer Science 2026",
-      "publishedAt": "2026-08-22T19:15:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/BSt3Yca9hOs/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=BSt3Yca9hOs"
     }
   ]
 }
