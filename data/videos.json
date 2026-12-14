@@ -1,11 +1,19 @@
 {
-  "updatedAt": "2026-12-14T05:02:18Z",
+  "updatedAt": "2026-12-14T22:32:50Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
     "url": "https://www.youtube.com/@BankSoIt"
   },
   "videos": [
+    {
+      "videoId": "NrC7PPPQkOE",
+      "title": "Linux Full Course in Hindi | Lecture 01: Linux Basics, Bash Shell & Core Commands | Bank SO IT",
+      "description": "Welcome to Lecture 01 of our complete Linux Fundamentals Series on Bank SO IT (@banksoit) — designed for IBPS SO IT, SBI SO IT, RRB SO IT, CWC, and Cloud/DevOps interview preparation!\n\nIn this class, we skip unnecessary textbook bloat and focus strictly on the core Linux concepts and shell commands you actually need to crack IT Officer exams and work confidently on real AWS and cloud Linux servers.\n\nPractice PDFs, Notes and Mock Tests: https://banksoit.com\nSubscribe for Daily Videos on Linux, Docker, Git and AWS: https://www.youtube.com/@banksoit\n\nVideo Timestamps:\n00:00 - Series Roadmap: Linux for Bank SO IT, Cloud and DevOps\n01:11 - What is Linux? (History, Open Source and Server-First Design)\n02:45 - Linux Distributions Explained (Ubuntu, Debian, RHEL, CentOS, Alpine)\n03:22 - What is the Linux Shell (bash) and echo $SHELL\n04:12 - Decoding the Linux Prompt (root@abc123:~# Explained)\n05:00 - Safe Read-Only Commands (whoami, hostname, date, uname -a, --help)\n06:11 - Must-Know Terminal Shortcuts (Tab, Ctrl+C, Ctrl+L, Up Arrow, Ctrl+R)\n07:18 - Filesystem Orientation Commands (pwd, ls, ls -a, cat)\n07:56 - Creating and Navigating Directories (mkdir, mkdir -p, cd, cd .., cd ~)\n08:55 - Output Redirection in Linux (Single-Arrow Overwrite vs Double-Arrow Append)\n09:38 - Interview and Exam Quick Check MCQs (uname -s and Production Scenario)\n10:55 - Upcoming Roadmap (Docker, Linux, Git, AWS) and Channel Update\n\nWhat You Will Master in This Series (20-30 Short Lectures):\n- Linux Architecture, Kernel vs. Distributions and File Permissions\n- Essential CLI Commands for AWS EC2, Docker and Kubernetes\n- Process Management, Networking, Logs and Shell Redirection\n- Previous Year and Expected MCQs for IBPS SO IT, RRB SO IT, SBI SO IT and CWC\n\nComment below: Which exam or role are you targeting right now — IBPS/RRB SO IT, CWC, or Cloud/DevOps?\n\n#linux #linuxcommands #linuxforbeginners #linuxtutorial #linuxtutorialhindi #linuxbasics #linuxfordevops #devops #cloudcomputing #ubuntu #bash #bashshell #awsec2 #docker #kubernetes #banksoit #ibpssoit #sbisoit #rrbsoit #itofficer #bankexams #cwc2026 #niclao #bobso #ubiso #adda247 #bankersadda #oliveboard #testbook #unacademy #physicswallah #pwskills #byjusexamprep #gradeup #studyiq #guidely #practicemock #ixambee #smartkeeda #affairscloud #utkarshclasses #exampur #wifistudy #scaler #upgrad #simplilearn #coursera #udemy #geeksforgeeks #codingninjas #apnacollege #codewithharry #freecodecamp #kodekloud #intellipaat #edureka #greatlearning #gatesmashers",
+      "publishedAt": "2026-12-14T13:51:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/NrC7PPPQkOE/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=NrC7PPPQkOE"
+    },
     {
       "videoId": "I7wqNlD0f1E",
       "title": "Punjab & Sind Bank IT Recruitment 2026 🔥 Last Date 15 Dec! 46 IT Manager (171 SO) | CS/IT Govt Jobs",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-09-26T16:23:58Z",
       "thumbnail": "https://i.ytimg.com/vi/4ItOSW7f4Co/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=4ItOSW7f4Co"
-    },
-    {
-      "videoId": "Lnagvk40Cy8",
-      "title": "Free Bank SO IT Exam Platform 2026: Daily Mocks, Detailed Solutions & Prep Tracker | All IT Exams",
-      "description": "Introducing Bank SO IT — a dedicated, 100% free daily preparation portal built for IBPS SO IT (Scale I), RRB SO IT (Scale II), and SBI SO aspirants.\n\nPractice 50-question sectional mocks, review memory pairs and exam traps, download cheat sheets, and track your daily preparation streak — completely free.\n\n🔗 Access Portal: https://banksoit.com\n📌 Subscribe to the channel: @BankSoIt \n\n⏱️ Timestamps:\n00:00 - Introduction to Bank SO IT Portal\n00:45 - Theme Toggle (Dark & Light Mode)\n01:10 - Student Profile, Signup & Streak Tracking\n01:45 - Resources, Notes & Revision Cheat Sheets\n02:30 - Live Daily Quiz Demo (Indian Banking History)\n03:15 - Deep Solutions: Answer Key, Memory Pairs & Exam Traps\n04:15 - The Vision Behind the Platform & Feedback\n\n📚 Target Exams:\n- IBPS SO IT Officer 2026\n- IBPS RRB SO IT Officer (Scale II)\n- SBI SO / Banking Awareness & English Grammar\n- Computer Related Exams\n\n#IBPSSOIT #BankSOIT #ITOfficer #BankExamPrep #FreeTestSeries #IBPS2026 #bpsc #tre4",
-      "publishedAt": "2026-09-26T07:06:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/Lnagvk40Cy8/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Lnagvk40Cy8"
     }
   ]
 }
