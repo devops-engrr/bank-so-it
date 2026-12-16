@@ -1,11 +1,19 @@
 {
-  "updatedAt": "2026-12-16T08:02:40Z",
+  "updatedAt": "2026-12-16T18:55:30Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
     "url": "https://www.youtube.com/@BankSoIt"
   },
   "videos": [
+    {
+      "videoId": "RKg1jM15H_s",
+      "title": "Linux Commands for Logs & Files: ls, grep, less, head, tail -f | Day 3 (DevOps, Cloud & Bank SO IT)",
+      "description": "Welcome to Day 3 of our complete Linux for DevOps, Cloud Engineering and Bank SO IT series on Bank SO IT (@banksoit)!\n\nIn this class, we cover two high-yield production modules in one power-packed session: Listing Files and Hidden Dotfiles (ls -l, ls -a, ls -lah, pipes, wc -l, grep, man and --help) plus Reading Large Files and Live Server Logs (cat, head, tail, less for 2GB+ logs, tail -f and tail -F).\n\nPractice Notes, Mock Tests and Quizzes: https://banksoit.com\nSubscribe for Daily Linux, Docker, AWS and IT Officer Classes: https://www.youtube.com/@banksoit\n\nVideo Timestamps:\n00:00 - Intro and Quick Recap of Day 1 and Day 2 (cd, pwd, mkdir, cat)\n01:30 - Listing Files with ls and Discovering Flags with ls --help\n02:15 - Reading ls -l Output Columns (File Type, Permissions, Links, Owner, Size, Date, Name)\n03:52 - Hidden Files and Dotfiles Explained (ls -a, .bashrc, .ssh, .aws, .env)\n05:16 - Essential ls Flags and Combos (-h, -t, ls -lah, ls -ltr)\n06:41 - Chaining Commands with Linux Pipes, wc -l and grep Filtering\n08:08 - Getting Offline Help in Linux (--help vs man Manual Pages)\n08:46 - Quiz 1: Looking Up a Forgotten ls Flag Without Internet\n09:18 - Module 4: Reading Files and Live Server Logs (cat, head, tail, wc -l)\n10:50 - Viewing Huge 2GB+ Log Files Safely with less (g, G, /word, ?word, q)\n12:44 - Real-Time Production Log Monitoring with tail -f, tail -n 100 -f and tail -F\n14:05 - Quiz 2: Finding Recent Database Errors Fast in a 2GB Log File\n14:55 - Upcoming 5-Day Practical Hands-On Lab Video Plan and Wrap-Up\n\nQuick Notes and Corrections from Day 3:\n- In ls -ltr, lowercase -r means reverse sort order (newest at the bottom), while uppercase -R means recursive.\n- Linux permission columns follow three groups: Owner (User), Group, and Others.\n- To follow only new log lines without printing old ones, run tail -n 0 -f filename.\n- Never run cat on massive multi-GB log files in production; use less or tail piped to grep instead.\n\nComment below: Which command do you use to watch live logs even after log rotation — tail -f or tail -F?\n\n#linux #linuxcommands #linuxlogs #lscommand #grep #tailcommand #lesscommand #linuxpipes #linuxforbeginners #linuxtutorialhindi #linuxfordevops #devops #cloudcomputing #aws #docker #kubernetes #ubuntu #bash #sre #banksoit #ibpssoit #sbisoit #rrbsoit #itofficer #cwc2026 #niclao #bobso #ubiso #bpsctre #trainwithshubham #abhishekveeramalla #mprashant #engineeringdigest #techworldwithnana #networkchuck #cloudchamp #techtutorialswithpiyush #devopsshack #kunalkushwaha #chaiaurcode #adda247 #bankersadda #oliveboard #testbook #yesofficer #bankingchronicle #ankushlamba #studified #nimishabansal #ashisharora #edutap #ixambee #practicemock #guidely #physicswallah #pwskills #unacademy #geeksforgeeks #apnacollege #codewithharry #kodekloud",
+      "publishedAt": "2026-12-16T10:28:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/RKg1jM15H_s/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RKg1jM15H_s"
+    },
     {
       "videoId": "TwOXdeHjR5o",
       "title": "Linux File System Explained in Hindi | Absolute vs Relative Path | Day 2 (DevOps, Cloud  Bank SO IT)",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-09-28T00:51:46Z",
       "thumbnail": "https://i.ytimg.com/vi/-32rp4Sx_ds/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=-32rp4Sx_ds"
-    },
-    {
-      "videoId": "-ECf5_bCTOU",
-      "title": "Ashish Arora Sir Se Badi Galti?! 😱 Divisibility Rule Exposed! #MathsZero",
-      "description": "A complete YouTube Shorts description tailored for engagement, ethical attribution, copyright clarity, and search optimization:\n🚨 Important Note Correction in THE MATHS HERO 2026 (Divisibility Rule of 11) 🚨\n\nIf you are studying from Ashish Arora Sir’s THE MATHS HERO 2026 Course, please make sure to check and correct this clerical mistake in your handwritten PDF notes!\n\n📌 The Concept:\nA number is divisible by 11 if the difference between the sum of digits at odd places and the sum of digits at even places is 0 or a multiple of 11.\n * Example: 2662\n *  * Since the result is 0, the number IS completely divisible by 11.\n * In the handwritten notes, it was mistakenly marked as \"NO\"—please correct it to \"YES\"!\n\n⏱️ Timestamps:\n * 00:00 - Divisibility Rule of 11 Explained\n * 00:13 - The Board Calculation (8 - 8 = 0)\n * 00:20 - The Clerical Error in the Handwritten Notes\n * 00:27 - Final Note & Correction (NO ➔ YES)\n\n\n⚠️ Ethical Disclaimer & Credit:\nAll original educational video clips, concepts, and course references belong entirely to Aashish Arora Sir and the official Yes Officer platform. We have immense respect for Aashish Sir's guidance and teaching. This video is created solely for educational review, student awareness, and correcting a small clerical note-taking slip-up to help fellow aspirants avoid confusion during revision.\n\n\n⚖️ Copyright Disclaimer:\nUnder Section 107 of the Copyright Act 1976 / Indian Copyright Act 1957, allowance is made for \"fair use\" for purposes such as criticism, comment, news reporting, teaching, scholarship, and research. Fair use is a use permitted by copyright statute that might otherwise be infringing.\n\n\nOriginal content, voiceover, and editing of this Short belong to this channel. If any copyright owner has an issue with this video, please contact us directly via email before taking action, and we will promptly resolve it.\n\n\n🔍 Keywords & Search Queries:\nAshish Arora sir maths, Ashish Arora sir mistake, THE MATHS HERO course notes, divisibility rule of 11, maths short tricks for banking, SBI PO maths preparation, IBPS PO quantitative aptitude, number system short tricks, maths zero batch revision, bank exam preparation 2026.\nHashtags:\n#AshishArora #MathsZero #BankExams #QuantitativeAptitude #NumberSystem #Shorts #MathTricks #IBPSPO #SBIPO",
-      "publishedAt": "2026-09-27T05:36:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/-ECf5_bCTOU/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-ECf5_bCTOU"
     }
   ]
 }
