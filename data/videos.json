@@ -1,11 +1,19 @@
 {
-  "updatedAt": "2026-12-16T18:55:30Z",
+  "updatedAt": "2026-12-17T00:55:35Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
     "url": "https://www.youtube.com/@BankSoIt"
   },
   "videos": [
+    {
+      "videoId": "68KBmUML8q0",
+      "title": "How to Install Linux (Ubuntu) on Windows 11 & 10 Using WSL (2026) | No VirtualBox | Hindi",
+      "description": "How to Install Linux (Ubuntu) on Windows 11 and Windows 10 using WSL (Windows Subsystem for Linux) without VirtualBox or Dual Boot — complete step-by-step guide in Hindi/Hinglish.\n\nIn this video, you will learn how to run real Ubuntu Linux natively inside Windows using PowerShell commands, fix the common BIOS Virtualization error, choose a specific Ubuntu version (Ubuntu 22.04 LTS / 24.04 LTS), set up your Linux username and password, and verify basic Linux commands. Works on Windows 11 and Windows 10 (version 2004 / build 19041 or higher).\n\nWebsite and Free IT / Linux Notes: https://banksoit.com\nSubscribe to Bank SO IT: https://www.youtube.com/@banksoit\n\n--- Commands Used in This Video ---\n1. Install WSL (Run PowerShell as Administrator):\nwsl --install\n\n2. Check all available Linux distributions online:\nwsl --list --online\n\n3. Install a specific Ubuntu version:\nwsl --install -d Ubuntu-22.04\n\n4. Move to your native Linux home folder (recommended for Linux permissions):\ncd ~\n\n5. Bonus Tip - Reset forgotten Ubuntu WSL password (run in Windows PowerShell):\nwsl -u root\npasswd your_username\n\n--- Video Chapters ---\n00:00 Intro - Why WSL is Better Than VirtualBox\n00:20 Step 1: Run wsl --install in PowerShell\n01:05 Common Error Fix: Enable Virtualization in BIOS\n02:05 Step 2: List and Install Specific Ubuntu Distro\n03:25 Step 3: Create Linux Username and Password\n03:55 Step 4: Verify Ubuntu and Test Basic Linux Commands\n05:35 Next Steps in Linux for DevOps and IT Series\n\n--- Topics Covered ---\n- How to install Linux on Windows 11 and Windows 10 using WSL\n- How to install Ubuntu on Windows without VirtualBox or VMware\n- Windows Subsystem for Linux (WSL 2) setup in Hindi\n- Fix BIOS virtualization not enabled error in WSL\n- Basic Linux commands for DevOps, Cloud, Software Engineering, and Bank SO IT preparation\n\nIf this tutorial saved your time, hit Like, comment \"WSL DONE\" if your setup worked, and drop any error message below so I can help you fix it.\n\n#wsl #linuxonwindows #ubuntuonwindows #linuxhindi #devops #linuxtutorial #windows11 #windows10 #banksoit #pwskills #physicswallah #apnacollege #codewithharry #trainwithshubham #kodekloud #geeksforgeeks #scaler #unacademy #coursera #udemy #simplilearn #upgrad #greatlearning #edureka #intellipaat #codingninjas #chaiaurcode #harkiratsingh #takeuforward #adda247 #oliveboard #testbook #byjus #vedantu #khanacademy #freecodecamp #devopshindi #cloudcomputing #itjobs",
+      "publishedAt": "2026-12-16T19:10:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/68KBmUML8q0/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=68KBmUML8q0"
+    },
     {
       "videoId": "RKg1jM15H_s",
       "title": "Linux Commands for Logs & Files: ls, grep, less, head, tail -f | Day 3 (DevOps, Cloud & Bank SO IT)",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-09-28T05:56:55Z",
       "thumbnail": "https://i.ytimg.com/vi/BrTC1zy6zzU/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=BrTC1zy6zzU"
-    },
-    {
-      "videoId": "-32rp4Sx_ds",
-      "title": "DBMS Complete Revision Part 2 | SQL Advanced, ACID, 2PL, Recovery | IBPS SO IT, RRB Scale 2, STET",
-      "description": "Complete your DBMS preparation with Part 2 of our Masterclass series on BankSoIT! 🚀\n\nThis session covers Modules 5 to 7, diving into Advanced SQL, Concurrency Control, Transaction Management, Database Recovery, and Relational Algebra—followed by a full 25-question cumulative exam test.\n\nTargeted for:\n• IBPS SO IT Officer & SBI SO IT\n• RRB Scale 2 IT Officer\n• BPSC TRE 3.0 / 4.0 Computer Science & Bihar STET Paper 2\n• DSSSB, KVS, NVS, EMRS PGT Computer Science\n• NIC Scientist B, NIELIT, GATE CS & State Technical Exams\n\n💡 ANNOUNCEMENTS:\n1. Attempt the full-length 25-Question DBMS Part 2 Practice Quiz on our platform: https://banksoit.com\n2. The upcoming NBFC IT Officer Job Profile, Strategy & Career Vlog is dropping soon!\n\n━━━━━━━━━━━━━━━━━━━━\n⏱️ CHAPTER TIMESTAMPS:\n00:00 - Introduction to DBMS Part 2 & Roadmap\n00:20 - Module 5: Advanced SQL (Joins, Subqueries, Set Operators, Views, Indexes)\n00:42 - SQL Joins Explained (Inner, Left, Right, Full, Cross, Self)\n02:05 - Subqueries: Nested Queries, IN, EXISTS, ANY / ALL Operators\n02:48 - Set Operators: UNION, UNION ALL, INTERSECT, EXCEPT\n03:20 - Views vs. Indexes: Storage Trade-Offs & Search Optimization\n03:58 - Module 5 Checkpoint: 5-Mark Practice Quiz & Answers\n04:26 - Module 6: Transactions & Concurrency Control\n05:10 - ACID Properties: Atomicity, Consistency, Isolation, Durability\n06:12 - Transaction Commands: COMMIT, ROLLBACK, SAVEPOINT\n07:42 - Concurrency Anomalies: Dirty Read, Non-Repeatable Read, Phantom Read, Lost Update\n09:30 - Locking Protocols: Shared (S) vs. Exclusive (X) & Two-Phase Locking (2PL)\n10:21 - Deadlock Conditions: Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait\n11:01 - Module 6 Checkpoint: 5-Mark Practice Quiz & Answers\n11:35 - Module 7: Database Recovery & Relational Algebra\n11:57 - Log-Based Recovery: UNDO, REDO & Checkpoints\n12:28 - Relational Algebra Operators (Selection σ, Projection π, Cartesian Product, Join)\n12:54 - Module 7 Checkpoint: 5-Mark Practice Quiz & Answers\n13:30 - Final 7-Module DBMS Recap & Scorecard Breakdown\n13:58 - Final Comprehensive Assessment: 25-Question Exam Quiz\n16:09 - Official Answer Key & Cut-Off Score Analysis (22+/25 Goal)\n17:15 - How to Access Free Quizzes & Notes on BankSoIT.com\n\n━━━━━━━━━━━━━━━━━━━━\n🌐 PLATFORM & COMMUNITY LINKS:\n• Practice Interactive Tests: https://banksoit.com\n• Join our Telegram Channel for Lecture Notes: https://t.me/banksoitt\n• Subscribe to BankSoIT for structured, exam-oriented IT & CS lectures!\n\n━━━━━━━━━━━━━━━━━━━━\n⚖️ COPYRIGHT DISCLAIMER:\nCopyright Disclaimer under Section 107 of the Copyright Act 1976: Allowance is made for \"fair use\" for purposes such as criticism, comment, news reporting, teaching, scholarship, education, and research. All materials and mock test questions presented in this session belong to BankSoIT and are designed strictly for educational and exam preparation purposes.\n\n#DBMS #IBPSSOIT #RRBSO #BPSCTRE #AdvancedSQL #Transactions #DatabaseManagement #BankSoIT #ComputerScience #TechExams2026",
-      "publishedAt": "2026-09-28T00:51:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/-32rp4Sx_ds/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=-32rp4Sx_ds"
     }
   ]
 }
