@@ -1,11 +1,19 @@
 {
-  "updatedAt": "2026-12-23T13:44:09Z",
+  "updatedAt": "2026-12-23T19:57:18Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
     "url": "https://www.youtube.com/@BankSoIt"
   },
   "videos": [
+    {
+      "videoId": "m8X7tcw9FZg",
+      "title": "LIVE Mega Launch: FREE E-Book for IBPS SO IT & RRB SO IT 2026 Interview (195+ Real Questions PDF)",
+      "description": "Download the 100% FREE IBPS SO IT & RRB SO IT Officer Interview 2026 Complete Question Bank E-Book (Updated till December 2026) directly here:\n👉 Free PDF Link: https://drive.google.com/file/d/1qlpVwJct6K3h12wJu2vGjAvT6iAUK-17/view?usp=sharing\n\nOther platforms charge ₹250 to ₹1,000+ for interview question banks, but on Bank SO IT, this complete e-book is 100% FREE for every aspirant.\n\nWhat’s inside this Free E-Book:\n• 195+ real candidate-reported interview questions from December 2026 panels (Kolkata, Noida, Lucknow, Jaipur & Hyderabad)\n• Crisp, panel-ready Expected Answers & likely follow-up questions\n• 10 structured chapters: HR & Background, Banking Awareness, RBI Guidelines, Networking, Cybersecurity, DBMS & SQL, CS Fundamentals, Programming, Emerging Tech & Current Affairs\n• Verified December 2026 updates (RBI Repo Rate, Union Budget 2026–27 & digital banking)\n• Fully interactive PDF with clickable Table of Contents & Quick-Revision checklists\n\nNote for IBPS RRB SO IT (Scale-II) 2026 Aspirants:\nYou can start preparing right now using this same e-book—it covers the core technical, banking, and HR questions asked in RRB SO IT interviews. Once the RRB SO IT 2026 results are declared, we will launch a dedicated interview session specifically for RRB SO IT!\n\nIf this free resource helps your preparation, please LIKE the stream, SUBSCRIBE to the channel, and SHARE this with a friend preparing for Bank IT Officer interviews. Your support helps us keep bringing free lectures, mock interviews, and study resources.\n\nWebsite: https://banksoit.com\n\nDisclaimer & Copyright Notice:\nThis e-book and video are created purely for educational and personal exam preparation purposes based on candidate-shared experiences. Unauthorized resale, commercial redistribution, or re-uploading of this PDF without permission is strictly prohibited.\n\n#ibpssoit #ibpssointerview #rrbsoit #ibpsrrbsoit #ibpsso2026 #rrbsoit2026 #bankitofficer #bankinterview #ibpssoitofficer #freeebook #bankingexams #itinterview #oliveboard #adda247",
+      "publishedAt": "2026-12-23T19:07:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/m8X7tcw9FZg/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=m8X7tcw9FZg"
+    },
     {
       "videoId": "2P1ovmuHa_8",
       "title": "IBPS RRB SO IT 2026 Self Given Exam Analysis (20 Dec) | Real Level, IT Questions & My Attempts",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-10-06T13:11:49Z",
       "thumbnail": "https://i.ytimg.com/vi/Ks7lhw4sZwI/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Ks7lhw4sZwI"
-    },
-    {
-      "videoId": "npOfXvrUoMU",
-      "title": "Union Bank SO Cloud Administrator (S06) | 5-Day Last Minute Preparation Strategy 2026",
-      "description": "Preparing for the Union Bank of India (UBI) Specialist Officer (SO) Cloud Administrator (S06 - MMGS-II) exam? With only 5 days left until October 10th, here is an actionable, high-yield crash plan designed especially for working professionals.\n\nIn this video, we break down:\n- Exam pattern, marking scheme, and time management (72 sec/question)\n- Day-wise roadmap (AWS, Azure/GCP, Linux, Networking, Docker, K8s, CI/CD)\n- High-priority vs. low-priority topics (Priority Matrix)\n- 3-Round Exam Hall Strategy to avoid negative marking\n\n📌 Timestamps:\n00:00 - Introduction & Why a 5-Day Plan?\n00:37 - Exam Pattern & Marking Scheme (50 Qs / 100 Marks)\n01:34 - 5-Day Battle Plan Overview\n03:02 - Day 1: Cloud Fundamentals & AWS\n04:01 - Day 2: Azure, GCP & Cloud Security\n05:13 - Day 3: Linux, Networking & High Availability/DR\n06:23 - Day 4: Docker, Kubernetes, Terraform & CI/CD\n07:30 - Day 5: 50-Q Full Mock & Error Analysis\n08:14 - High-Yield Priority Matrix\n08:48 - Daily Routine for Working Professionals\n09:08 - Exam-Hall 3-Round Strategy (Avoid Negative Marking)\n09:53 - 9th October Night Checklist & Final Tips\n\n🔔 Subscribe to Bank SO IT for exam-oriented IT officer preparation and full-length mocks!\n\n#UnionBankSO #CloudAdministrator #BankSO #DevOps #AWS #Azure #Kubernetes #BankExamPrep",
-      "publishedAt": "2026-10-06T04:37:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/npOfXvrUoMU/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=npOfXvrUoMU"
     }
   ]
 }
