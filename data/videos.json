@@ -1,11 +1,19 @@
 {
-  "updatedAt": "2026-12-24T15:41:17Z",
+  "updatedAt": "2026-12-24T21:17:21Z",
   "channel": {
     "name": "Bank SO IT",
     "handle": "@BankSoIt",
     "url": "https://www.youtube.com/@BankSoIt"
   },
   "videos": [
+    {
+      "videoId": "h-J4tB2tPyU",
+      "title": "Linux Managing Files & Wildcards (touch, cp, mv, rm -rf, *, ?) + Free Browser Lab | Day 4",
+      "description": "Welcome to Day 4 of our complete Linux for DevOps, Cloud Engineering and Bank SO IT series on Bank SO IT (@banksoit)!\n\nIn this class, we master Linux File Management (touch, cp, cp -r, mv for moving and renaming, rm, rm -r, rm -rf, rm -i) and Shell Wildcards / Globs (* and ?) — followed by a complete 10-minute LIVE hands-on terminal demo on a free browser Linux terminal (webterm.app) that works on mobile, tablet, or any laptop with zero VM or WSL setup!\n\nFree Practice Notes, Mock Tests and Quizzes: https://banksoit.com\nFree Browser Linux Terminal Used in Demo: https://webterm.app\nSubscribe for Daily Linux, Docker, AWS and IT Officer Classes: https://www.youtube.com/@banksoit\n\nVideo Timestamps:\n00:00 - Intro, RRB SO IT Quick Update and Day 4 Agenda\n01:02 - Core File Commands Overview (touch, cp, mv)\n02:00 - Creating Empty Files with touch and Copying Files/Folders with cp and cp -r\n03:13 - cp vs mv Explained (Moving Files vs Renaming in the Same Directory)\n04:36 - Removing Files Safely with rm, rmdir, rm -r, rm -rf and rm -i\n05:31 - The Deadly rm -rf Space Trap and Production Deletion Habits\n06:21 - Linux Shell Wildcards and Globs Explained (* and ? Patterns)\n08:00 - Quick Check Quiz: Glob Matching (? vs *) with Answer Reveal\n08:32 - LIVE Hands-On Demo on Free Browser Linux Terminal (webterm.app)\n09:10 - Live Demo: Permission Denied Explained, mkdir, touch and cp\n11:32 - Live Demo: Renaming and Moving Files with mv\n12:44 - Live Demo: rm -r Folder Deletion Behavior and rm -irf Priority Test\n17:18 - Live Demo: Practicing * and ? Wildcards with ls and rm\n18:40 - Upcoming SEBI, NABARD Notifications, Live Lab Series Roadmap and Wrap-Up\n\nQuick Notes and Clarifications from Day 4:\n- Shell Globs (* and ?) are wildcard filename patterns expanded by Bash (not global variables).\n- In rm -rf / root/oldproject, the stray space causes Bash to split arguments so / (root) gets targeted first.\n- Plain ls displays .log files normally; only dotfiles starting with a leading dot (like .bashrc or .env) are hidden and require ls -a.\n- Always preview wildcard deletes using ls *.tmp before running rm *.tmp.\n\nQuestion for Comments: If a folder contains a.log, ab.log, and 1.log, which files will ls ?.log display? Drop your answer below!\n\n#linux #linuxcommands #rmrf #linuxwildcards #linuxfilemanagement #touchcommand #cpcommand #mvcommand #rmcommand #linuxforbeginners #linuxtutorialhindi #linuxfordevops #devops #cloudcomputing #aws #docker #kubernetes #ubuntu #bash #banksoit #ibpssoit #sbisoit #rrbsoit #itofficer #sebigradea #nabard #cwc2026 #niclao #bobso #trainwithshubham #abhishekveeramalla #mprashant #technicalguftgu #engineeringdigest #techworldwithnana #networkchuck #cloudchamp #techtutorialswithpiyush #devopsshack #kunalkushwaha #chaiaurcode #adda247 #bankersadda #oliveboard #testbook #yesofficer #bankingchronicle #ankushlamba #studified #edutap #ixambee #practicemock #guidely #physicswallah #pwskills #unacademy #geeksforgeeks #apnacollege",
+      "publishedAt": "2026-12-24T16:15:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/h-J4tB2tPyU/maxresdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=h-J4tB2tPyU"
+    },
     {
       "videoId": "m8X7tcw9FZg",
       "title": "LIVE Mega Launch: FREE E-Book for IBPS SO IT & RRB SO IT 2026 Interview (195+ Real Questions PDF)",
@@ -397,14 +405,6 @@
       "publishedAt": "2026-10-07T05:25:35Z",
       "thumbnail": "https://i.ytimg.com/vi/5cqc9LlxdXQ/maxresdefault.jpg",
       "url": "https://www.youtube.com/watch?v=5cqc9LlxdXQ"
-    },
-    {
-      "videoId": "Ks7lhw4sZwI",
-      "title": "Cloud Computing & AWS Complete Revision | Day 1 | Union Bank SO (S06), BPSC TRE CS, IBPS IT",
-      "description": "Day 01 of our 5-Day Crash Course for the Union Bank of India (UBI) Specialist Officer (SO) Cloud Administrator (Post Code: S06 - MMGS-II) exam.\n\nToday's focus: Building rapid recall for Cloud Infrastructure & AWS Core services to tackle Professional Knowledge MCQs under tight time limits (50 Questions / 100 Marks / 60 Min).\n\n📌 Key Topics Covered:\n- Cloud Fundamentals: 5 NIST Characteristics, IaaS vs PaaS vs SaaS, Public/Private/Hybrid\n- Architecture Patterns: Scalability vs Elasticity, Vertical vs Horizontal, HA vs Fault Tolerance\n- AWS Core Services: EC2, S3, EBS, EFS, VPC (Subnets, IGW, NAT), IAM, KMS, Secrets Manager\n- Critical Exam Traps: Security Group vs NACL, CloudWatch vs CloudTrail, S3 vs EBS vs EFS\n- Practice: Exam-level MCQs & 1-Page Summary Cheat Sheet\n\n⏱️ Timestamps:\n00:00 - Introduction & Day 1 Target\n00:37 - How to Use This Masterclass (Concept to Trap to Memory to MCQ)\n01:11 - Day 1 Detailed Roadmap\n02:11 - What is Cloud Computing? (NIST Keywords)\n03:42 - 4 Core Characteristics You Must Recognize\n04:40 - IaaS vs PaaS vs SaaS (Memory Rule)\n05:50 - Public vs Private vs Hybrid Cloud\n06:30 - Scalability vs Elasticity (Exam Trap)\n07:31 - Vertical vs Horizontal Scaling\n08:32 - High Availability (HA) vs Fault Tolerance (FT)\n09:25 - Stateless vs Stateful Architecture\n10:30 - Load Balancing (L4 vs L7 Routing)\n11:33 - Shared Responsibility Model & Principle of Least Privilege\n12:31 - AWS Service Map Overview\n13:28 - AWS EC2 Core Concepts & Instance Types\n14:31 - AWS S3 Object Storage Essentials\n15:16 - Storage Shootout: EBS vs EFS vs S3\n15:52 - AWS VPC Architecture (Subnets, IGW, NAT Gateway)\n17:02 - Public vs Private Subnet Routing Rules\n17:39 - Security Group vs NACL (High-Yield Comparison)\n19:03 - AWS IAM: AuthN, AuthZ & Least Privilege\n20:32 - KMS vs Secrets Manager\n21:23 - CloudWatch vs CloudTrail (Monitoring vs Audit)\n22:19 - Day 1 Rapid-Fire Exam Trap Recall\n22:20 - Solved Practice MCQs\n22:46 - Complete AWS Service Mapping\n23:25 - Day 1 Final Revision Cheat Sheet & Assignment\n\n🔔 Subscribe to Bank SO IT for Day 2 (Azure + GCP + Security)!\n\n#UnionBankSO #CloudAdministrator #BankSO #AWS #CloudComputing #BankExamPrep #UBISO",
-      "publishedAt": "2026-10-06T13:11:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ks7lhw4sZwI/maxresdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=Ks7lhw4sZwI"
     }
   ]
 }
